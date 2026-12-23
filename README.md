@@ -3,7 +3,7 @@
 A free, read-only Markdown document reader for Windows 11 x64.
 
 ## Downloads
-Version 1.0.0 is available. Download official packages from the [v1.0.0 release](https://github.com/TurboKia/MarkdownReaderWindows-Releases/releases/tag/v1.0.0). Obtain the companion ELK source archive and checksums from the same release.
+Version 1.0.1 is available with a graphical Windows installer. Download Setup.exe (recommended) or the portable ZIP from the [v1.0.1 release](https://github.com/TurboKia/MarkdownReaderWindows-Releases/releases/tag/v1.0.1). Obtain the companion ELK source archive and checksums from the same release.
 
 ## Features
 - Markdown, Mermaid diagrams, KaTeX mathematics and supported local raster images
